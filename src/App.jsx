@@ -7,7 +7,7 @@ import Students from './Students/Students.jsx'
 import UserGreeting from './userGreeting/userGreeting.jsx';
 import List from './list/list.jsx';
 import ImgOnClick from './imgOnClick.jsx';
-import Components from './components/components.jsx';
+import Components from './components/Components.jsx';
 import Form from './form/form.jsx';
 function App() {
     const products = [{id: 1, name: "toyota", price: 10000}, 
