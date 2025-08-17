@@ -8,7 +8,7 @@ import UserGreeting from './userGreeting/UserGreeting.jsx';
 import List from './list/List.jsx';
 import ImgOnClick from './ImgOnClick.jsx';
 import Components from './components/Components.jsx';
-import Form from './form/form.jsx';
+import Form from './form/Form.jsx';
 function App() {
     const products = [{id: 1, name: "toyota", price: 10000}, 
                         {id: 2, name: "lexus", price: 30000}, 
