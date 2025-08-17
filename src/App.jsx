@@ -4,9 +4,9 @@ import Food from './Food.jsx'
 import Card from "./Card.jsx";
 import Button  from './Button/Button.jsx';
 import Students from './Students/Students.jsx'
-import UserGreeting from './userGreeting/userGreeting.jsx';
-import List from './list/list.jsx';
-import ImgOnClick from './imgOnClick.jsx';
+import UserGreeting from './userGreeting/UserGreeting.jsx';
+import List from './list/List.jsx';
+import ImgOnClick from './ImgOnClick.jsx';
 import Components from './components/Components.jsx';
 import Form from './form/form.jsx';
 function App() {
